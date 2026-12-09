@@ -1,0 +1,131 @@
+{
+  "note": "Measured end to end through IntentClassifier.predict on this machine, one fresh process per model, CPU only. Not a production latency guarantee.",
+  "environment": {
+    "timestamp_utc": "2026-12-08T02:47:51+00:00",
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "git_commit": "c68a31e19b3f9e3e0f85eef91c4bfbac45678d7a-dirty",
+    "packages": {
+      "banking77-intent": "2.0.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0",
+      "sentence-transformers": "6.2.0",
+      "transformers": "5.26.0",
+      "tokenizers": "0.23.3",
+      "huggingface-hub": "2.6.0",
+      "torch": "2.15.0"
+    },
+    "torch_threads": 4,
+    "cuda_available": false
+  },
+  "models": {
+    "tfidf_word": {
+      "family": "tfidf_word",
+      "bundle_size_mb": 5.810443878173828,
+      "load_seconds_including_integrity_check": 0.1417264350000096,
+      "rss_mb_before_load": 140.69140625,
+      "rss_mb_after_load": 158.5859375,
+      "peak_rss_mb": 163.0625,
+      "single_message": {
+        "runs": 300,
+        "warmup_runs": 20,
+        "mean_ms": 0.5566103166666666,
+        "p50_ms": 0.553467,
+        "p90_ms": 0.6055546,
+        "p95_ms": 0.6180452500000001,
+        "p99_ms": 0.6593098399999999,
+        "max_ms": 0.717285
+      },
+      "batch": [
+        {
+          "batch_size": 32,
+          "repeats": 5,
+          "median_seconds": 0.0013722439998673508,
+          "messages_per_second": 23319.467968592544,
+          "median_ms_per_message": 0.04288262499585471
+        },
+        {
+          "batch_size": 256,
+          "repeats": 5,
+          "median_seconds": 0.005439931000182696,
+          "messages_per_second": 47059.42042121535,
+          "median_ms_per_message": 0.021249730469463657
+        }
+      ]
+    },
+    "tfidf_word_char": {
+      "family": "tfidf_word_char",
+      "bundle_size_mb": 11.556205749511719,
+      "load_seconds_including_integrity_check": 0.23619709300010072,
+      "rss_mb_before_load": 140.68359375,
+      "rss_mb_after_load": 172.17578125,
+      "peak_rss_mb": 176.38671875,
+      "single_message": {
+        "runs": 300,
+        "warmup_runs": 20,
+        "mean_ms": 1.3909590333333335,
+        "p50_ms": 1.367546,
+        "p90_ms": 1.5162629,
+        "p95_ms": 1.5544994,
+        "p99_ms": 1.8461330399999998,
+        "max_ms": 2.28208
+      },
+      "batch": [
+        {
+          "batch_size": 32,
+          "repeats": 5,
+          "median_seconds": 0.004154926999945019,
+          "messages_per_second": 7701.699693020707,
+          "median_ms_per_message": 0.12984146874828184
+        },
+        {
+          "batch_size": 256,
+          "repeats": 5,
+          "median_seconds": 0.019057406999991144,
+          "messages_per_second": 13433.097167947295,
+          "median_ms_per_message": 0.07444299609371541
+        }
+      ]
+    },
+    "minilm": {
+      "family": "minilm",
+      "bundle_size_mb": 87.45890235900879,
+      "load_seconds_including_integrity_check": 4.989818593000109,
+      "rss_mb_before_load": 140.58984375,
+      "rss_mb_after_load": 829.20703125,
+      "peak_rss_mb": 992.62890625,
+      "single_message": {
+        "runs": 300,
+        "warmup_runs": 20,
+        "mean_ms": 5.905277643333333,
+        "p50_ms": 5.5680215,
+        "p90_ms": 7.0710267,
+        "p95_ms": 8.04229805,
+        "p99_ms": 9.826570569999998,
+        "max_ms": 16.717539
+      },
+      "batch": [
+        {
+          "batch_size": 32,
+          "repeats": 5,
+          "median_seconds": 0.06363981499998772,
+          "messages_per_second": 502.8298715199938,
+          "median_ms_per_message": 1.9887442187496163
+        },
+        {
+          "batch_size": 256,
+          "repeats": 5,
+          "median_seconds": 0.5342111410000143,
+          "messages_per_second": 479.21127126023964,
+          "median_ms_per_message": 2.086762269531306
+        }
+      ]
+    }
+  }
+}

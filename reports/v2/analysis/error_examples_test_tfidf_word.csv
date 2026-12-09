@@ -1,0 +1,58 @@
+true_label,predicted_label,confidence,text
+pin_blocked,get_physical_card,0.7006852856189287,How can I unlock the pin?
+pin_blocked,get_physical_card,0.6574169003708096,Will you reinstate my PIN?
+pin_blocked,get_physical_card,0.5075039330137593,Where can I view my PIN?
+pin_blocked,get_physical_card,0.5020086369516387,How do I get my PIN unlocked?
+pin_blocked,get_physical_card,0.30710229780749654,Can I reactivate my PIN?
+unable_to_verify_identity,verify_my_identity,0.8085162545966812,I can't verify my identity.
+unable_to_verify_identity,verify_my_identity,0.6119581085512895,Why can't I verify my identity?
+unable_to_verify_identity,verify_my_identity,0.6021470646087858,What do i need to verify my id?
+unable_to_verify_identity,verify_my_identity,0.4458153994278007,I cannot verify my identity
+unable_to_verify_identity,verify_my_identity,0.23797897903584983,How do I show this stupid system that this is really my identity?
+verify_my_identity,why_verify_identity,0.614386646949844,I need to verify my identity
+verify_my_identity,why_verify_identity,0.5862478127171933,What do you need to verify my identity?
+verify_my_identity,why_verify_identity,0.5611540987569389,What do you need for my identity check?
+verify_my_identity,why_verify_identity,0.47628980414134314,What can I use to verify my identify?
+verify_my_identity,why_verify_identity,0.22972265889927143,Is there any way to verify who I am?
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.8177422372338822,I transferred some money but it is yet to arrive.
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.30311160195836745,I transferred some money but I think it has gotten lost somewhere.
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.2726152486595151,I made an out of country transfer and it hasn't went through yet.
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.20601942993307967,I didn't get the money I transferred
+card_acceptance,card_not_working,0.32448097593791414,Where am I able to use the card?
+card_acceptance,card_not_working,0.2809130238657365,Where should my card work?
+card_acceptance,card_not_working,0.2680280758038343,"I am traveling to Germany, Will I be able to use my card there?"
+card_acceptance,card_not_working,0.21505707710450747,Can I make online purchases with my card?
+fiat_currency_support,exchange_via_app,0.8706998652259015,Am I able to exchange currencies?
+fiat_currency_support,exchange_via_app,0.8396015652969281,Can I exchange currencies?
+fiat_currency_support,exchange_via_app,0.6672738052104621,How do I change currencies to euros?
+fiat_currency_support,exchange_via_app,0.40314134426110293,I want to make a currency exchange to EU.
+pending_top_up,top_up_failed,0.779519699932228,Topping up my card is not working because I believe the top up is pending
+pending_top_up,top_up_failed,0.4066173832725017,It doesn't look like the top-up completed.
+pending_top_up,top_up_failed,0.19191543696054908,"OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?"
+pending_top_up,top_up_failed,0.0958346899007484,My card was topped this morning but I can't see the funds. Why didn't it complete?
+top_up_reverted,top_up_failed,0.6860160792163348,"I believe my money did not go through with my top up, was there a problem on your end?"
+top_up_reverted,top_up_failed,0.5474519803724712,The app wouldn't accept my top up.
+top_up_reverted,top_up_failed,0.5442006129526837,On my last transaction it seem that my top-up was not successful.
+top_up_reverted,top_up_failed,0.3217951415081554,"My top-up showed as complete, but it's no longer there! What's going on here?"
+wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.5447050604221159,I used an ATM in a foreign currency but the rate applied is wrong!
+wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.5140829216173565,Can you look to make sure the exchange rate is correct
+wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.48733116089531064,Why is the exchange rate wrong for my international withdrawal?
+wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.3341105910851707,I feel like too much money was taken during my currency exchange.
+card_payment_not_recognised,compromised_card,0.4125880858089951,What should I do to get transactions off of my account if I didn't make them?  My card must have been compromised and I need to freeze it asap!
+card_payment_not_recognised,compromised_card,0.3422142800469479,Somebody used my card to make a purchase
+card_payment_not_recognised,compromised_card,0.33941463606849664,Can you freeze my account?  I just saw there are transactions on my account that I don't recognize.  How can I fix this?
+card_payment_not_recognised,extra_charge_on_statement,0.602474628507071,There is a fraudulent charge on my statement.
+card_payment_not_recognised,extra_charge_on_statement,0.39805653894188636,I have an unauthorized transaction on my statement
+card_payment_not_recognised,extra_charge_on_statement,0.28926510661665683,I see a charge on my account that I don't recall making. I feel like my account may have been compromised.
+card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,0.523720006932196,The exchange rate was wrong when I bought something outside the country.
+card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,0.5191093563672092,The exchange rate seems off on this transaction
+card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,0.47551321309327255,How can I check the exchange rate applied to my transaction?
+card_swallowed,card_not_working,0.17150790159093404,How do I retrieve my card from the machine?
+card_swallowed,card_not_working,0.14314664963430782,I was retrieving money and my card wouldn't remove.
+card_swallowed,card_not_working,0.09653452238992584,I was taking out funds and was unable to regain my card.
+contactless_not_working,card_not_working,0.58111066674331,"I wanted to use my card contactless but it doesn't seem to be working, what could be the problem?"
+contactless_not_working,card_not_working,0.3426359216472649,My contanctless has stopped working
+contactless_not_working,card_not_working,0.11307349145966586,The NFC payment wouldn't work on the bus today. Help?
+get_disposable_virtual_card,disposable_card_limits,0.9790005991625832,how many transactions can i make with a disposable card
+get_disposable_virtual_card,disposable_card_limits,0.5534838354136667,Can you explain disposable cards?
+get_disposable_virtual_card,disposable_card_limits,0.4825166642867004,Can you explain the disposable cards to me?

@@ -1,0 +1,3 @@
+champion,other,metric,mean_difference,std_difference,min_difference,folds_champion_better,n_folds
+minilm,tfidf_word,macro_f1,0.04611148373864249,0.004230249046965562,0.041764973100061886,5,5
+minilm,tfidf_word_char,macro_f1,0.025117124291687266,0.003967807685270882,0.01921323746585013,5,5

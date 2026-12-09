@@ -1,0 +1,18 @@
+{
+  "experiment": "tfidf_logistic_regression_baseline",
+  "seed": 42,
+  "train_examples": 8002,
+  "validation_examples": 2001,
+  "accuracy": 0.8440779610194903,
+  "macro_f1": 0.8416459268320605,
+  "fit_seconds": 2.8866245000390336,
+  "validation_prediction_seconds": 0.025702600018121302,
+  "config": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_iter": 2000
+  }
+}

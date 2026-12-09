@@ -1,0 +1,76 @@
+true_label,predicted_label,confidence,text
+declined_transfer,failed_transfer,0.7058148995364051,How do I make my transfer go through
+declined_transfer,failed_transfer,0.6902583138417567,My transfer was not approved
+declined_transfer,failed_transfer,0.638512725230133,My recent transfer didn't go through - why not?
+declined_transfer,failed_transfer,0.34790854013802375,Why was my transfer request decline?
+declined_transfer,failed_transfer,0.3453607019574095,"i have tried everything to complete a transfer but can't, what should i do next"
+get_disposable_virtual_card,disposable_card_limits,0.8965722693638757,What are the benefits of a disposable card?
+get_disposable_virtual_card,disposable_card_limits,0.841459862739033,What is the function of the disposable cards?
+get_disposable_virtual_card,disposable_card_limits,0.7373784340977165,Are there any disposable virtual cards?
+get_disposable_virtual_card,disposable_card_limits,0.7352867989788037,Are there virtual disposable cards?
+get_disposable_virtual_card,disposable_card_limits,0.6469610627535233,In what way can I use the disposable cards?
+pending_top_up,top_up_failed,0.7928554550568095,Problem with my top up going through
+pending_top_up,top_up_failed,0.7260503339728258,"I tried to top up, but it didn't finish."
+pending_top_up,top_up_failed,0.690717618367165,why isn't my top-up going through?
+pending_top_up,top_up_failed,0.6325932701781698,"How come my top-up didn't go through instantly, like it usually does?"
+pending_top_up,top_up_failed,0.5504027920357081,My top up did not complete.
+pending_transfer,transfer_not_received_by_recipient,0.7404555104713387,How much longer do I have to wait until my transaction is complete? I transferred money to another country many hours ago and the transaction is still pending.
+pending_transfer,transfer_not_received_by_recipient,0.6834360647498176,Why is the transaction not posting?
+pending_transfer,transfer_not_received_by_recipient,0.6213526038237736,"I transferred money to another country several days ago, but my transaction is still pending. i have checked that the accounts are keyed in correctly. what sees to be the problem?"
+pending_transfer,transfer_not_received_by_recipient,0.44464996826921127,I sent payment with EU transfer and they still haven't received it. How long does it take?
+pending_transfer,transfer_not_received_by_recipient,0.4225893471395186,"Hi, I'm trying to transfer money from one country to another, but it's taking a long time! All the account information is right, so why is it taking so long?"
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.9643555456529702,There is a payment I don't recognise!
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.8577521992974463,There is a payment showing on my app that I didn't do. Will you please cancel this payment and refund my money ?
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.5637528609264059,I don't know where this debit transaction on my statement came from.
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.5346254013253644,I have an unknown charge.
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.48277727032874956,My accounts been charged a payment for something I didn't make.
+why_verify_identity,unable_to_verify_identity,0.8290116647346447,Why should I have to prove my identity?
+why_verify_identity,unable_to_verify_identity,0.8041684719949704,Why does it matter that I prove my identity?
+why_verify_identity,unable_to_verify_identity,0.7867380020385474,I am not comfortable verifying my indentity.
+why_verify_identity,unable_to_verify_identity,0.7333390582167428,I'm not verifying my identity.
+why_verify_identity,unable_to_verify_identity,0.6818180243804565,It's requiring me to verify my identity?
+top_up_reverted,top_up_failed,0.837916652274637,My top up was rejected. Why?
+top_up_reverted,top_up_failed,0.7745741744587823,Why didn't my top up work?
+top_up_reverted,top_up_failed,0.730937013688953,Why was my top-up declined?
+top_up_reverted,top_up_failed,0.630598163291059,"If my top-up didn't transfer, what went wrong?"
+top_up_reverted,top_up_failed,0.4593449568418051,I topped up but the app declined it
+transfer_timing,balance_not_updated_after_bank_transfer,0.694877908784342,How long do European transfers take?
+transfer_timing,balance_not_updated_after_bank_transfer,0.605342026807127,"I need some money transferred ASAP, how long does the process take?"
+transfer_timing,balance_not_updated_after_bank_transfer,0.5651786944476318,Why hasn't the transfer shown up in my account yet?
+transfer_timing,balance_not_updated_after_bank_transfer,0.540287837873197,What is the time period for money to be transferred?
+transfer_timing,balance_not_updated_after_bank_transfer,0.44870802514747254,How long does it take for a transfer to reach my account?
+unable_to_verify_identity,why_verify_identity,0.7339506779512324,I need help verifying my identity.
+unable_to_verify_identity,why_verify_identity,0.631797127367943,What proof do you need for my identification?
+unable_to_verify_identity,why_verify_identity,0.5460507540806856,My identity verification didn't work
+unable_to_verify_identity,why_verify_identity,0.4887277128420989,Problem verifying my account
+unable_to_verify_identity,why_verify_identity,0.46195633277096954,I'm still waiting on my identity verification.
+top_up_failed,top_up_reverted,0.8471336676325656,Looks like my top-up has been cancelled
+top_up_failed,top_up_reverted,0.6941095566827976,My top-up was declined
+top_up_failed,top_up_reverted,0.6261818030042738,Why was my top-up rejected?
+top_up_failed,top_up_reverted,0.6130953473743957,Why did the app deny my top-up?
+top_up_failed,top_up_reverted,0.5862978850461548,Why did my top-up not work?
+transfer_fee_charged,card_payment_fee_charged,0.7114142782268754,what is this fee for transfering
+transfer_fee_charged,card_payment_fee_charged,0.6306863255154906,"I have used my account abroad for a while without any fees, why am I being charged additional fees all of a sudden?"
+transfer_fee_charged,card_payment_fee_charged,0.5151776388787133,Why was I charged a fee when making this transfer when I shouldn't have been?
+transfer_fee_charged,card_payment_fee_charged,0.4580121012616564,Im not sure why Im being charged an extra fee just for purchasing an item from another country? I paid for the item and the shipping why am I getting charged extra?
+transfer_fee_charged,card_payment_fee_charged,0.422379950657917,My transaction went through but I was charged a fee. Why?
+transfer_not_received_by_recipient,balance_not_updated_after_bank_transfer,0.7724082324856222,I transferred some money but it is not here yet
+transfer_not_received_by_recipient,balance_not_updated_after_bank_transfer,0.67976347423987,I transferred some money but it hasn't arrived.
+transfer_not_received_by_recipient,balance_not_updated_after_bank_transfer,0.6172914423387269,"I can't see if the transfer I did a couple days ago is in my account yet. I double checked my info before sending, too. Can you check this?"
+transfer_not_received_by_recipient,balance_not_updated_after_bank_transfer,0.4341601724007362,I transferred money and it hasn't come yet
+transfer_not_received_by_recipient,balance_not_updated_after_bank_transfer,0.3975121574069271,Why isn't the transfer I made to a friend showing?
+wrong_amount_of_cash_received,declined_cash_withdrawal,0.5466934003435702,my atm transaction was wrong
+wrong_amount_of_cash_received,declined_cash_withdrawal,0.5463426310728227,Why didn't the ATM give me all my money
+wrong_amount_of_cash_received,declined_cash_withdrawal,0.43322484755407714,Cash withdrawal was incorrect at ATM.
+wrong_amount_of_cash_received,declined_cash_withdrawal,0.4049154264271178,Why did I get less from the ATM?
+wrong_amount_of_cash_received,declined_cash_withdrawal,0.3259522251294442,The ATM did not give me as much cash as I requested.
+beneficiary_not_allowed,failed_transfer,0.8685503552191942,Why was my transfer stopped ?
+beneficiary_not_allowed,failed_transfer,0.6845282200765066,"I have to transfer money over to my mother, and I have tried numerous times and all that keeps happening is error messages."
+beneficiary_not_allowed,failed_transfer,0.4965535507775785,I have made several unsuccessful attempts to make a transfer.  I'm getting frustrated at getting error messages and it not going through.
+beneficiary_not_allowed,failed_transfer,0.4659372005832846,Why can I not do a  transfer
+beneficiary_not_allowed,failed_transfer,0.4026495608187043,i tried to do a transfer to an account but it didn't work
+card_arrival,card_delivery_estimate,0.6915365030175676,How long does it take for a new card to ship?
+card_arrival,card_delivery_estimate,0.6711439609859354,How long will it take for me to get my card?
+card_arrival,card_delivery_estimate,0.6292960718649377,When will my new card be delivered?
+card_arrival,card_delivery_estimate,0.5235609725406468,When will my new card arrive?
+card_arrival,card_delivery_estimate,0.4961701989865772,My card isn't here yet.

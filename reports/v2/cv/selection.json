@@ -1,0 +1,145 @@
+{
+  "selection_metric": "macro_f1",
+  "selection_rule": "highest mean CV score; ties -> smaller C; champion = best family",
+  "C_grid": [
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0,
+    100.0,
+    300.0
+  ],
+  "families": {
+    "minilm": {
+      "C": 30.0,
+      "cv_mean_macro_f1": 0.9218339589275899,
+      "cv_std_macro_f1": 0.002731641884988775,
+      "cv_mean_accuracy": 0.9214231884057972,
+      "all_folds_converged": true,
+      "selected_at_grid_boundary": false,
+      "oof_pooled": {
+        "accuracy": 0.9214235729281216,
+        "macro_f1": 0.9220375738535861,
+        "weighted_f1": 0.921467610433049,
+        "macro_precision": 0.9248448127224994,
+        "macro_recall": 0.9202117927932951,
+        "n": 10003,
+        "errors": 786,
+        "nll": 0.2890636103541984,
+        "brier": 0.12009449050140757,
+        "ece": 0.03130816236267945,
+        "mce": 0.1792025182928358,
+        "mean_confidence": 0.8906376065946479,
+        "top3_accuracy": 0.9799060281915425,
+        "top5_accuracy": 0.9905028491452564
+      }
+    },
+    "tfidf_word": {
+      "C": 10.0,
+      "cv_mean_macro_f1": 0.8757224751889474,
+      "cv_std_macro_f1": 0.004331634277458071,
+      "cv_mean_accuracy": 0.8777364817591204,
+      "all_folds_converged": true,
+      "selected_at_grid_boundary": false,
+      "oof_pooled": {
+        "accuracy": 0.8777366789963011,
+        "macro_f1": 0.8762341251258627,
+        "weighted_f1": 0.8778920352100235,
+        "macro_precision": 0.8804256412198341,
+        "macro_recall": 0.8739580965619139,
+        "n": 10003,
+        "errors": 1223,
+        "nll": 0.6235424154664931,
+        "brier": 0.23224246204003676,
+        "ece": 0.1735374741283939,
+        "mce": 0.3448719997509048,
+        "mean_confidence": 0.7042017867082258,
+        "top3_accuracy": 0.9627111866440068,
+        "top5_accuracy": 0.9777066879936019
+      }
+    },
+    "tfidf_word_char": {
+      "C": 10.0,
+      "cv_mean_macro_f1": 0.8967168346359026,
+      "cv_std_macro_f1": 0.0024765529464816248,
+      "cv_mean_accuracy": 0.8973311344327837,
+      "all_folds_converged": true,
+      "selected_at_grid_boundary": false,
+      "oof_pooled": {
+        "accuracy": 0.8973308007597721,
+        "macro_f1": 0.8969484126838456,
+        "weighted_f1": 0.8975486762456346,
+        "macro_precision": 0.9005972791332243,
+        "macro_recall": 0.8948387944070467,
+        "n": 10003,
+        "errors": 1027,
+        "nll": 0.44829139171566806,
+        "brier": 0.1720520880864343,
+        "ece": 0.09678113076306462,
+        "mce": 0.29099093330316794,
+        "mean_confidence": 0.8005601077521394,
+        "top3_accuracy": 0.9711086673997801,
+        "top5_accuracy": 0.9840047985604319
+      }
+    }
+  },
+  "family_ranking": [
+    "minilm",
+    "tfidf_word_char",
+    "tfidf_word"
+  ],
+  "champion": "minilm",
+  "protocol": {
+    "data": "official training set only (test set not loaded)",
+    "n_splits": 5,
+    "cv_seed": 42,
+    "stratified": true,
+    "folds_sha256": "75d8b81967d1a927dfc0df8b56e07560686a8cff8064e8836b0c176c4fa6d63b",
+    "train_sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "train_rows": 10003,
+    "classifier": "LogisticRegression(lbfgs, multinomial)",
+    "max_iter": 5000,
+    "tfidf_features_refit_per_fold": true,
+    "embeddings_frozen_encoder_computed_once": true
+  },
+  "timings": {
+    "tfidf_word": {
+      "total_seconds": 70.87800404899997,
+      "embedding_seconds": null
+    },
+    "tfidf_word_char": {
+      "total_seconds": 145.85128567499999,
+      "embedding_seconds": null
+    },
+    "minilm": {
+      "total_seconds": 45.698855417999994,
+      "embedding_seconds": 0.010788801999979114
+    }
+  },
+  "environment": {
+    "timestamp_utc": "2026-12-08T02:37:27+00:00",
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "git_commit": "c68a31e19b3f9e3e0f85eef91c4bfbac45678d7a",
+    "packages": {
+      "banking77-intent": "2.0.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0",
+      "sentence-transformers": "6.2.0",
+      "transformers": "5.26.0",
+      "tokenizers": "0.23.3",
+      "huggingface-hub": "2.6.0",
+      "torch": "2.15.0"
+    },
+    "torch_threads": 4,
+    "cuda_available": false
+  }
+}

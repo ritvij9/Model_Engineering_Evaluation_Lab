@@ -1,0 +1,430 @@
+{
+  "champion": "minilm",
+  "families": {
+    "tfidf_word": {
+      "oof": {
+        "n": 10003,
+        "errors": 1223,
+        "ece": 0.1735374741283939,
+        "mce": 0.3448719997509048,
+        "mean_confidence": 0.7042017867082258,
+        "mean_confidence_correct": 0.7509824675242056,
+        "mean_confidence_errors": 0.3683601043171361,
+        "weakest_intents": [
+          {
+            "intent": "card_acceptance",
+            "f1-score": 0.7586206896551724,
+            "support": 59.0
+          },
+          {
+            "intent": "top_up_failed",
+            "f1-score": 0.7766323024054983,
+            "support": 145.0
+          },
+          {
+            "intent": "card_not_working",
+            "f1-score": 0.7787610619469026,
+            "support": 112.0
+          },
+          {
+            "intent": "compromised_card",
+            "f1-score": 0.7790697674418605,
+            "support": 86.0
+          },
+          {
+            "intent": "pending_transfer",
+            "f1-score": 0.7887323943661971,
+            "support": 148.0
+          }
+        ],
+        "top_confusion_pairs": [
+          {
+            "intent_pair": "unable_to_verify_identity <-> why_verify_identity",
+            "count": 23
+          },
+          {
+            "intent_pair": "disposable_card_limits <-> get_disposable_virtual_card",
+            "count": 22
+          },
+          {
+            "intent_pair": "top_up_failed <-> top_up_reverted",
+            "count": 21
+          },
+          {
+            "intent_pair": "pending_top_up <-> top_up_failed",
+            "count": 20
+          },
+          {
+            "intent_pair": "pending_transfer <-> transfer_not_received_by_recipient",
+            "count": 19
+          }
+        ]
+      },
+      "test": {
+        "n": 3080,
+        "errors": 339,
+        "ece": 0.1477502509662328,
+        "mce": 0.6107406254227389,
+        "mean_confidence": 0.7421848139688322,
+        "mean_confidence_correct": 0.7870300673595987,
+        "mean_confidence_errors": 0.379586467231101,
+        "weakest_intents": [
+          {
+            "intent": "balance_not_updated_after_bank_transfer",
+            "f1-score": 0.7045454545454546,
+            "support": 40.0
+          },
+          {
+            "intent": "wrong_exchange_rate_for_cash_withdrawal",
+            "f1-score": 0.7532467532467533,
+            "support": 40.0
+          },
+          {
+            "intent": "top_up_failed",
+            "f1-score": 0.7804878048780488,
+            "support": 40.0
+          },
+          {
+            "intent": "card_payment_not_recognised",
+            "f1-score": 0.7837837837837838,
+            "support": 40.0
+          },
+          {
+            "intent": "verify_my_identity",
+            "f1-score": 0.7848101265822784,
+            "support": 40.0
+          }
+        ],
+        "top_confusion_pairs": [
+          {
+            "intent_pair": "get_physical_card <-> pin_blocked",
+            "count": 8
+          },
+          {
+            "intent_pair": "verify_my_identity <-> why_verify_identity",
+            "count": 8
+          },
+          {
+            "intent_pair": "unable_to_verify_identity <-> verify_my_identity",
+            "count": 8
+          },
+          {
+            "intent_pair": "card_payment_wrong_exchange_rate <-> wrong_exchange_rate_for_cash_withdrawal",
+            "count": 7
+          },
+          {
+            "intent_pair": "balance_not_updated_after_bank_transfer <-> transfer_not_received_by_recipient",
+            "count": 7
+          }
+        ]
+      }
+    },
+    "tfidf_word_char": {
+      "oof": {
+        "n": 10003,
+        "errors": 1027,
+        "ece": 0.09678113076306462,
+        "mce": 0.29099093330316794,
+        "mean_confidence": 0.8005601077521394,
+        "mean_confidence_correct": 0.8403171515383535,
+        "mean_confidence_errors": 0.45308277082413767,
+        "weakest_intents": [
+          {
+            "intent": "topping_up_by_card",
+            "f1-score": 0.7821782178217822,
+            "support": 103.0
+          },
+          {
+            "intent": "balance_not_updated_after_bank_transfer",
+            "f1-score": 0.8,
+            "support": 171.0
+          },
+          {
+            "intent": "pending_transfer",
+            "f1-score": 0.8041958041958042,
+            "support": 148.0
+          },
+          {
+            "intent": "pending_top_up",
+            "f1-score": 0.8054607508532423,
+            "support": 149.0
+          },
+          {
+            "intent": "compromised_card",
+            "f1-score": 0.8068181818181818,
+            "support": 86.0
+          }
+        ],
+        "top_confusion_pairs": [
+          {
+            "intent_pair": "pending_top_up <-> top_up_failed",
+            "count": 21
+          },
+          {
+            "intent_pair": "balance_not_updated_after_bank_transfer <-> transfer_timing",
+            "count": 19
+          },
+          {
+            "intent_pair": "card_arrival <-> card_delivery_estimate",
+            "count": 17
+          },
+          {
+            "intent_pair": "top_up_failed <-> top_up_reverted",
+            "count": 17
+          },
+          {
+            "intent_pair": "balance_not_updated_after_bank_transfer <-> transfer_not_received_by_recipient",
+            "count": 16
+          }
+        ]
+      },
+      "test": {
+        "n": 3080,
+        "errors": 268,
+        "ece": 0.08495018037096952,
+        "mce": 0.9472349600573124,
+        "mean_confidence": 0.8280368326160433,
+        "mean_confidence_correct": 0.8633312053037386,
+        "mean_confidence_errors": 0.4577093102361959,
+        "weakest_intents": [
+          {
+            "intent": "balance_not_updated_after_bank_transfer",
+            "f1-score": 0.7294117647058823,
+            "support": 40.0
+          },
+          {
+            "intent": "top_up_failed",
+            "f1-score": 0.810126582278481,
+            "support": 40.0
+          },
+          {
+            "intent": "card_not_working",
+            "f1-score": 0.8172043010752689,
+            "support": 40.0
+          },
+          {
+            "intent": "failed_transfer",
+            "f1-score": 0.8275862068965517,
+            "support": 40.0
+          },
+          {
+            "intent": "why_verify_identity",
+            "f1-score": 0.8292682926829268,
+            "support": 40.0
+          }
+        ],
+        "top_confusion_pairs": [
+          {
+            "intent_pair": "unable_to_verify_identity <-> why_verify_identity",
+            "count": 8
+          },
+          {
+            "intent_pair": "balance_not_updated_after_bank_transfer <-> transfer_not_received_by_recipient",
+            "count": 7
+          },
+          {
+            "intent_pair": "top_up_failed <-> top_up_reverted",
+            "count": 7
+          },
+          {
+            "intent_pair": "verify_my_identity <-> why_verify_identity",
+            "count": 6
+          },
+          {
+            "intent_pair": "card_arrival <-> card_delivery_estimate",
+            "count": 5
+          }
+        ]
+      }
+    },
+    "minilm": {
+      "oof": {
+        "n": 10003,
+        "errors": 786,
+        "ece": 0.03130816236267945,
+        "mce": 0.1792025182928358,
+        "mean_confidence": 0.8906376065946479,
+        "mean_confidence_correct": 0.91696696478768,
+        "mean_confidence_errors": 0.5818873591834807,
+        "weakest_intents": [
+          {
+            "intent": "lost_or_stolen_card",
+            "f1-score": 0.8292682926829268,
+            "support": 82.0
+          },
+          {
+            "intent": "balance_not_updated_after_bank_transfer",
+            "f1-score": 0.8305084745762712,
+            "support": 171.0
+          },
+          {
+            "intent": "compromised_card",
+            "f1-score": 0.8383233532934131,
+            "support": 86.0
+          },
+          {
+            "intent": "pending_transfer",
+            "f1-score": 0.8402777777777778,
+            "support": 148.0
+          },
+          {
+            "intent": "topping_up_by_card",
+            "f1-score": 0.8440366972477065,
+            "support": 103.0
+          }
+        ],
+        "top_confusion_pairs": [
+          {
+            "intent_pair": "card_payment_wrong_exchange_rate <-> wrong_exchange_rate_for_cash_withdrawal",
+            "count": 23
+          },
+          {
+            "intent_pair": "card_arrival <-> card_delivery_estimate",
+            "count": 19
+          },
+          {
+            "intent_pair": "declined_transfer <-> failed_transfer",
+            "count": 19
+          },
+          {
+            "intent_pair": "top_up_failed <-> top_up_reverted",
+            "count": 17
+          },
+          {
+            "intent_pair": "pending_top_up <-> top_up_failed",
+            "count": 16
+          }
+        ]
+      },
+      "test": {
+        "n": 3080,
+        "errors": 214,
+        "ece": 0.028660555914431427,
+        "mce": 0.14039552370707198,
+        "mean_confidence": 0.9018589246050491,
+        "mean_confidence_correct": 0.9245824315646938,
+        "mean_confidence_errors": 0.5975338267249481,
+        "weakest_intents": [
+          {
+            "intent": "transfer_not_received_by_recipient",
+            "f1-score": 0.7764705882352941,
+            "support": 40.0
+          },
+          {
+            "intent": "balance_not_updated_after_bank_transfer",
+            "f1-score": 0.7837837837837838,
+            "support": 40.0
+          },
+          {
+            "intent": "pending_transfer",
+            "f1-score": 0.8333333333333334,
+            "support": 40.0
+          },
+          {
+            "intent": "direct_debit_payment_not_recognised",
+            "f1-score": 0.8354430379746836,
+            "support": 40.0
+          },
+          {
+            "intent": "declined_transfer",
+            "f1-score": 0.8405797101449275,
+            "support": 40.0
+          }
+        ],
+        "top_confusion_pairs": [
+          {
+            "intent_pair": "card_arrival <-> card_delivery_estimate",
+            "count": 7
+          },
+          {
+            "intent_pair": "balance_not_updated_after_bank_transfer <-> transfer_not_received_by_recipient",
+            "count": 6
+          },
+          {
+            "intent_pair": "exchange_via_app <-> fiat_currency_support",
+            "count": 5
+          },
+          {
+            "intent_pair": "card_payment_not_recognised <-> compromised_card",
+            "count": 5
+          },
+          {
+            "intent_pair": "verify_my_identity <-> why_verify_identity",
+            "count": 5
+          }
+        ]
+      }
+    }
+  },
+  "test_error_overlap": [
+    {
+      "champion": "minilm",
+      "other": "tfidf_word",
+      "other_wrong_champion_right": 199,
+      "other_right_champion_wrong": 74,
+      "both_wrong": 140
+    },
+    {
+      "champion": "minilm",
+      "other": "tfidf_word_char",
+      "other_wrong_champion_right": 130,
+      "other_right_champion_wrong": 76,
+      "both_wrong": 138
+    }
+  ],
+  "v1_correction": {
+    "purpose": "Corrects V1 MiniLM error analysis, which used C=1 instead of the selected C=10",
+    "split": "V1 holdout: train_test_split(test_size=0.2, random_state=42, stratify=labels)",
+    "C": 10.0,
+    "accuracy": 0.9205397301349325,
+    "macro_f1": 0.9223665511024036,
+    "weighted_f1": 0.9206249296679252,
+    "macro_precision": 0.9272429382032674,
+    "macro_recall": 0.9210063570825574,
+    "n": 2001,
+    "errors": 159,
+    "v1_recorded_validation_macro_f1_C10": 0.9223665511024036,
+    "top_undirected_confusions": [
+      {
+        "intent_pair": "card_payment_not_recognised <-> direct_debit_payment_not_recognised",
+        "count": 6
+      },
+      {
+        "intent_pair": "card_arrival <-> card_delivery_estimate",
+        "count": 5
+      },
+      {
+        "intent_pair": "declined_transfer <-> failed_transfer",
+        "count": 4
+      },
+      {
+        "intent_pair": "balance_not_updated_after_bank_transfer <-> pending_transfer",
+        "count": 4
+      },
+      {
+        "intent_pair": "pending_top_up <-> top_up_failed",
+        "count": 4
+      },
+      {
+        "intent_pair": "card_payment_wrong_exchange_rate <-> wrong_exchange_rate_for_cash_withdrawal",
+        "count": 4
+      },
+      {
+        "intent_pair": "top_up_failed <-> top_up_reverted",
+        "count": 4
+      },
+      {
+        "intent_pair": "declined_card_payment <-> top_up_failed",
+        "count": 4
+      },
+      {
+        "intent_pair": "transfer_not_received_by_recipient <-> transfer_timing",
+        "count": 3
+      },
+      {
+        "intent_pair": "pending_transfer <-> transfer_not_received_by_recipient",
+        "count": 3
+      }
+    ]
+  }
+}

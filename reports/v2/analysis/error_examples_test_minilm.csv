@@ -1,0 +1,49 @@
+true_label,predicted_label,confidence,text
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.6015387177467346,I made an out of country transfer and it hasn't went through yet.
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.550696611404419,I transferred some money but it is yet to arrive.
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.4900016188621521,I have completed a transfer but it is not showing up.
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.45978203415870667,I didn't get the money I transferred
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.44265103340148926,Where is my transfer from [country]?
+card_arrival,card_delivery_estimate,0.9064933657646179,How long does a card delivery take?
+card_arrival,card_delivery_estimate,0.8286166787147522,When will I get my card?
+card_arrival,card_delivery_estimate,0.7235940098762512,How long should my new card take to arrive?
+card_arrival,card_delivery_estimate,0.6759117245674133,How do I know when my card will arrive?
+card_payment_not_recognised,compromised_card,0.8962801098823547,What should I do to get transactions off of my account if I didn't make them?  My card must have been compromised and I need to freeze it asap!
+card_payment_not_recognised,compromised_card,0.7916737794876099,Somebody used my card to make a purchase
+card_payment_not_recognised,compromised_card,0.5612490773200989,There are some strange charges on my card that I didn't make from a few days ago.  Is my card stolen and if so should I cancel it?  Will I get refunded the charges?
+card_payment_not_recognised,compromised_card,0.4575570225715637,I think there has been a purchase made that wasn't by me.
+declined_transfer,declined_card_payment,0.6974536180496216,When I try and to buy something using my card it keeps getting declined.
+declined_transfer,declined_card_payment,0.576694130897522,My card is being declined online. Could you tell me what might be broken or wrong with the account?
+declined_transfer,declined_card_payment,0.44072556495666504,The card got declined twice when I tried to use it to buy something online yesterday.
+declined_transfer,declined_card_payment,0.27216440439224243,"I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?"
+balance_not_updated_after_bank_transfer,transfer_timing,0.8864503502845764,When will my transfer be available in my account.
+balance_not_updated_after_bank_transfer,transfer_timing,0.7488701939582825,How long does it take for an international transfer into my account?
+balance_not_updated_after_bank_transfer,transfer_timing,0.6612129211425781,How long until my transfer will be available to me
+card_delivery_estimate,card_arrival,0.8261569738388062,I am waiting for my card to arrive.
+card_delivery_estimate,card_arrival,0.8250686526298523,my card was not in the mail again can you advise?
+card_delivery_estimate,card_arrival,0.6225365996360779,When can I expect to receive my new card?
+card_payment_not_recognised,direct_debit_payment_not_recognised,0.5323981046676636,There is a fraudulent charge on my statement.
+card_payment_not_recognised,direct_debit_payment_not_recognised,0.4518229365348816,I think my statement has a fraudulent charge
+card_payment_not_recognised,direct_debit_payment_not_recognised,0.4001825451850891,I have an unauthorized transaction on my statement
+fiat_currency_support,exchange_via_app,0.8644881844520569,Can I exchange currencies?
+fiat_currency_support,exchange_via_app,0.8265307545661926,How do I change currencies to euros?
+fiat_currency_support,exchange_via_app,0.8225834369659424,Am I able to exchange currencies?
+get_disposable_virtual_card,getting_virtual_card,0.8680905103683472,how do VR cards work
+get_disposable_virtual_card,getting_virtual_card,0.7643870711326599,how does a virtual card work
+get_disposable_virtual_card,getting_virtual_card,0.6228518486022949,how do i get a virtual card for one time use
+pending_top_up,topping_up_by_card,0.47268179059028625,So I just put my top-up into the card and it hasn't changed.
+pending_top_up,topping_up_by_card,0.3767504096031189,"OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?"
+pending_top_up,topping_up_by_card,0.16047076880931854,Where is the money I topped off with?
+pending_transfer,transfer_not_received_by_recipient,0.8428485989570618,Someone transferred money to me and it doesn't show
+pending_transfer,transfer_not_received_by_recipient,0.4761998653411865,When will the transfer be completed?
+pending_transfer,transfer_not_received_by_recipient,0.3201510012149811,Why hasn't my transfer gone through yet?
+pending_transfer,transfer_timing,0.5841356515884399,How long can an EU transfer take?
+pending_transfer,transfer_timing,0.425243079662323,When will the transfer go through?
+pending_transfer,transfer_timing,0.3512471616268158,When will my transfer go through?
+why_verify_identity,verify_my_identity,0.9894559979438782,What other methods are there to verify my identity?
+why_verify_identity,verify_my_identity,0.563228189945221,Do I have to do an identity check?
+why_verify_identity,verify_my_identity,0.5210322141647339,What is the need to verify my identity?
+Refund_not_showing_up,request_refund,0.8056824207305908,"I requested a refund, and never received it. What can I do?"
+Refund_not_showing_up,request_refund,0.7783365845680237,I requested a refund from a store but it hasn't arrived.
+Refund_not_showing_up,reverted_card_payment?,0.6745411157608032,I bought something and returned it and the money from the return isn't in my account.
+Refund_not_showing_up,reverted_card_payment?,0.5159626007080078,Why doesn't a return show up im my account from a purchase I made?

@@ -1,0 +1,44 @@
+{
+  "champion": "minilm",
+  "models": {
+    "tfidf_word": {
+      "bundle": "models/v2/tfidf_word",
+      "C": 10.0,
+      "fit_seconds": 10.938479968000138,
+      "escalation": {
+        "threshold": 0.5886508275062267,
+        "coverage": 0.6904928521443567,
+        "selective_accuracy": 0.9700304039380339,
+        "target_accuracy": 0.97,
+        "target_reached": true,
+        "source": "out-of-fold CV predictions on the training set"
+      }
+    },
+    "tfidf_word_char": {
+      "bundle": "models/v2/tfidf_word_char",
+      "C": 10.0,
+      "fit_seconds": 14.724388942000132,
+      "escalation": {
+        "threshold": 0.622726198392808,
+        "coverage": 0.7894631610516845,
+        "selective_accuracy": 0.9701152336330252,
+        "target_accuracy": 0.97,
+        "target_reached": true,
+        "source": "out-of-fold CV predictions on the training set"
+      }
+    },
+    "minilm": {
+      "bundle": "models/v2/minilm",
+      "C": 30.0,
+      "fit_seconds": 11.720616244999974,
+      "escalation": {
+        "threshold": 0.6653143763542175,
+        "coverage": 0.8818354493651904,
+        "selective_accuracy": 0.9700714204738692,
+        "target_accuracy": 0.97,
+        "target_reached": true,
+        "source": "out-of-fold CV predictions on the training set"
+      }
+    }
+  }
+}

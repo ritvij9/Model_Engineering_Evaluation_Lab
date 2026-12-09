@@ -1,0 +1,3 @@
+model,accuracy,macro_f1,test_examples
+word_char_tfidf,0.8996753246753246,0.8996393853103619,3080
+minilm_embeddings_logreg_C10,0.9295454545454546,0.9294277062366627,3080

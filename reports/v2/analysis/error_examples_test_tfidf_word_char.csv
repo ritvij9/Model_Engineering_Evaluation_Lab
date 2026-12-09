@@ -1,0 +1,53 @@
+true_label,predicted_label,confidence,text
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.8635054277652572,I transferred some money but it is yet to arrive.
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.6686625220086888,Where is my money? I transfered it and it isn't in my account.
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.37233748286839996,I transferred some money but I think it has gotten lost somewhere.
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.2980526334246699,I didn't get the money I transferred
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.2548858373235496,I made an out of country transfer and it hasn't went through yet.
+top_up_failed,top_up_reverted,0.8141475680333222,Why was my top-up unsuccessful?
+top_up_failed,top_up_reverted,0.7503600393474398,How do I know if my top up was unsuccessful?
+top_up_failed,top_up_reverted,0.6617314847486708,Why didn`t my topup go through?
+top_up_failed,top_up_reverted,0.618962291881436,I topped up but the app did not accept it.
+unable_to_verify_identity,why_verify_identity,0.8208929293854725,It is impossible to verify my identity
+unable_to_verify_identity,why_verify_identity,0.5908913130024281,I cannot verify my identity
+unable_to_verify_identity,why_verify_identity,0.5159954623878534,I do not have what is required to prove my identity
+unable_to_verify_identity,why_verify_identity,0.4572138771049073,Why can't I verify my identity?
+verify_my_identity,why_verify_identity,0.8547655506770196,I need to verify my identity
+verify_my_identity,why_verify_identity,0.5019394012545718,What do you need for my identity check?
+verify_my_identity,why_verify_identity,0.4520079905377023,What can I use to verify my identify?
+verify_my_identity,why_verify_identity,0.42793710163526033,Is there any way to verify who I am?
+virtual_card_not_working,get_disposable_virtual_card,0.6016679401616695,Why did the disposable virtual card which I used to pay a gym subscription get denied?
+virtual_card_not_working,get_disposable_virtual_card,0.5245925341540478,Is there a trick to get the disposable virtual card to work?
+virtual_card_not_working,get_disposable_virtual_card,0.4731648998251882,Why is my disposable virtual card being denied?
+virtual_card_not_working,get_disposable_virtual_card,0.3922980254418766,My transaction was just declined when I was using my disposable virtual card. What can I do?
+why_verify_identity,unable_to_verify_identity,0.5393846475611817,I won't verify my identity.
+why_verify_identity,unable_to_verify_identity,0.5271697419255104,I do not wish to verify my identity.
+why_verify_identity,unable_to_verify_identity,0.5034460543712663,I'd rather not verify my identity.
+why_verify_identity,unable_to_verify_identity,0.23732417932042726,"Since my id hasn't been verified, when can I use my account?"
+card_acceptance,card_not_working,0.2936503113529708,Where should my card work?
+card_acceptance,card_not_working,0.22848120042713704,areas card is accpeted
+card_acceptance,card_not_working,0.2161975664546723,"I am traveling to Germany, Will I be able to use my card there?"
+card_arrival,card_delivery_estimate,0.9316246555752182,How long does a card delivery take?
+card_arrival,card_delivery_estimate,0.8536845409221783,When will I get my card?
+card_arrival,card_delivery_estimate,0.48615189659275093,How do I know when my card will arrive?
+disposable_card_limits,getting_virtual_card,0.8430218286041616,How many virtual cards do I get?
+disposable_card_limits,getting_virtual_card,0.6321111272849975,Can you explain the virtual cards limit?
+disposable_card_limits,getting_virtual_card,0.5463306229176331,Do these virtual cards have any caps on using them?
+fiat_currency_support,exchange_via_app,0.8857282307301199,Am I able to exchange currencies?
+fiat_currency_support,exchange_via_app,0.7544428472928982,Can I exchange currencies?
+fiat_currency_support,exchange_via_app,0.6502041415601995,I want to make a currency exchange to EU.
+pending_top_up,top_up_failed,0.7409826616411191,Topping up my card is not working because I believe the top up is pending
+pending_top_up,top_up_failed,0.25673399024579996,"OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?"
+pending_top_up,top_up_failed,0.22267950945274212,"I've already topped up, but I cannot see the funds being available. What happened?"
+pending_transfer,balance_not_updated_after_bank_transfer,0.5905452073360984,Someone transferred money to me and it doesn't show
+pending_transfer,balance_not_updated_after_bank_transfer,0.4083461862029344,"I transferred money yesterday, but it still isn't available?"
+pending_transfer,balance_not_updated_after_bank_transfer,0.2656079697074236,Why is my transfer not done yet?
+pending_transfer,failed_transfer,0.49944174685932996,Why hasn't my transfer gone through yet?
+pending_transfer,failed_transfer,0.404501827656428,My transfer hasn't gone through yet.
+pending_transfer,failed_transfer,0.30286888821510666,When will my transfer go through?
+pin_blocked,card_not_working,0.7583536397659393,"How do I reset my PIN, I can't seem to use my card?"
+pin_blocked,card_not_working,0.5914944610448912,What do I do if the bank machine won't accept my PIN attempts anymore?
+pin_blocked,card_not_working,0.43829345263073105,"My card's frozen, what can I do?"
+top_up_reverted,top_up_failed,0.6927843338493169,"I believe my money did not go through with my top up, was there a problem on your end?"
+top_up_reverted,top_up_failed,0.6289074967065243,The app wouldn't accept my top up.
+top_up_reverted,top_up_failed,0.5931007742241701,On my last transaction it seem that my top-up was not successful.

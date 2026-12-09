@@ -1,0 +1,24 @@
+{
+  "experiment": "word_plus_char_tfidf_logistic_regression",
+  "seed": 42,
+  "train_examples": 8002,
+  "validation_examples": 2001,
+  "accuracy": 0.8900549725137431,
+  "macro_f1": 0.8907728900642959,
+  "fit_seconds": 5.921654199948534,
+  "validation_prediction_seconds": 0.10945049999281764,
+  "config": {
+    "word_ngram_range": [
+      1,
+      2
+    ],
+    "char_analyzer": "char_wb",
+    "char_ngram_range": [
+      3,
+      5
+    ],
+    "char_max_features": 200000,
+    "min_df": 2,
+    "max_iter": 2000
+  }
+}

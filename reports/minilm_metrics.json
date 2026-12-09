@@ -1,0 +1,19 @@
+{
+  "experiment": "minilm_embeddings_logistic_regression",
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 42,
+  "train_examples": 8002,
+  "validation_examples": 2001,
+  "embedding_dimensions": 384,
+  "accuracy": 0.9045477261369316,
+  "macro_f1": 0.9073320832749759,
+  "embedding_generation_seconds": 17.7211096000392,
+  "classifier_fit_seconds": 0.9464700999669731,
+  "validation_prediction_seconds": 0.002038500038906932,
+  "versions": {
+    "sentence-transformers": "6.2.0",
+    "scikit-learn": "1.9.1",
+    "datasets": "5.1.0",
+    "pandas": "3.1.0"
+  }
+}

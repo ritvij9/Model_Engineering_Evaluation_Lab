@@ -1,0 +1,51 @@
+{
+  "seeds": [
+    1,
+    2
+  ],
+  "n_splits": 5,
+  "per_seed": {
+    "1": {
+      "champion": "minilm",
+      "folds_sha256": "6877149c13ef727346b1940b10c5993ddcbf7923c94c8a76b0b0c4e21f193b16"
+    },
+    "2": {
+      "champion": "minilm",
+      "folds_sha256": "3d933deb1214e2ab52ec7766fbf6f270ec695eb0d4c7696160bcf1582925d71e"
+    }
+  },
+  "summary": [
+    {
+      "family": "minilm",
+      "seeds": 2,
+      "mean_of_cv_macro_f1": 0.9224589221300397,
+      "sd_across_seeds": 0.0017295447522116842,
+      "selected_C_values": [
+        10.0,
+        30.0
+      ],
+      "times_champion": 2
+    },
+    {
+      "family": "tfidf_word",
+      "seeds": 2,
+      "mean_of_cv_macro_f1": 0.8774138221100286,
+      "sd_across_seeds": 0.0014581931619256177,
+      "selected_C_values": [
+        30.0
+      ],
+      "times_champion": 0
+    },
+    {
+      "family": "tfidf_word_char",
+      "seeds": 2,
+      "mean_of_cv_macro_f1": 0.9001964577054637,
+      "sd_across_seeds": 0.0010450506212074254,
+      "selected_C_values": [
+        30.0
+      ],
+      "times_champion": 0
+    }
+  ],
+  "champion_stable": true
+}

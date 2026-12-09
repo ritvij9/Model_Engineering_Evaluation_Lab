@@ -1,0 +1,192 @@
+{
+  "test_set_status": "secondary historical benchmark (previously examined in V1)",
+  "disclosure": "The official BANKING77 test set was already examined in V1 (two models were scored on it and the results published). V2 never uses it for any choice: hyperparameters, the champion model and the escalation threshold are all selected by cross-validation on the training set. Because the test set has been seen before, V2 test results are a secondary historical benchmark, not an untouched independent evaluation.",
+  "used_for_selection": false,
+  "test_sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+  "test_rows": 3080,
+  "champion_selected_by_cv": "minilm",
+  "models": {
+    "tfidf_word": {
+      "C": 10.0,
+      "accuracy": 0.8899350649350649,
+      "macro_f1": 0.8902348281827225,
+      "weighted_f1": 0.8902348281827225,
+      "macro_precision": 0.8943030421667472,
+      "macro_recall": 0.8899350649350648,
+      "n": 3080,
+      "errors": 339,
+      "nll": 0.5322235688217191,
+      "brier": 0.19860609101912102,
+      "ece": 0.1477502509662328,
+      "mce": 0.6107406254227389,
+      "mean_confidence": 0.7421848139688322,
+      "top3_accuracy": 0.9714285714285714,
+      "top5_accuracy": 0.9863636363636363,
+      "escalation_at_stored_threshold": {
+        "threshold": 0.5886508275062267,
+        "target_accuracy": 0.97,
+        "coverage": 0.7448051948051948,
+        "selective_accuracy": 0.9768962510897995,
+        "target_met_on_test": true
+      },
+      "batch_predict_seconds_all_test": 0.06111794900016321,
+      "predictions_sha256": "f6716032854491ecb9fdf3ea4487a7b11630e5b3ea2c5d465a085039792f6e44",
+      "accuracy_ci95": [
+        0.8792207792207792,
+        0.900974025974026
+      ],
+      "macro_f1_ci95": [
+        0.8783171145124179,
+        0.8998818335254356
+      ]
+    },
+    "tfidf_word_char": {
+      "C": 10.0,
+      "accuracy": 0.912987012987013,
+      "macro_f1": 0.913214528602229,
+      "weighted_f1": 0.9132145286022291,
+      "macro_precision": 0.9164556649481034,
+      "macro_recall": 0.9129870129870129,
+      "n": 3080,
+      "errors": 268,
+      "nll": 0.37861489002555326,
+      "brier": 0.14488117852319984,
+      "ece": 0.08495018037096952,
+      "mce": 0.9472349600573124,
+      "mean_confidence": 0.8280368326160433,
+      "top3_accuracy": 0.9753246753246754,
+      "top5_accuracy": 0.9899350649350649,
+      "escalation_at_stored_threshold": {
+        "threshold": 0.622726198392808,
+        "target_accuracy": 0.97,
+        "coverage": 0.8288961038961039,
+        "selective_accuracy": 0.9761065413239326,
+        "target_met_on_test": true
+      },
+      "batch_predict_seconds_all_test": 0.2545321769998736,
+      "predictions_sha256": "316a8d8e2e93dba30a6f4f0157cd62c68c5503305cad5d770c49d2d83697c73d",
+      "accuracy_ci95": [
+        0.9029220779220779,
+        0.923051948051948
+      ],
+      "macro_f1_ci95": [
+        0.9025347870061085,
+        0.922245131980946
+      ]
+    },
+    "minilm": {
+      "C": 30.0,
+      "accuracy": 0.9305194805194805,
+      "macro_f1": 0.9303319694109918,
+      "weighted_f1": 0.930331969410992,
+      "macro_precision": 0.9327343092469522,
+      "macro_recall": 0.9305194805194806,
+      "n": 3080,
+      "errors": 214,
+      "nll": 0.2649415214768684,
+      "brier": 0.10990035497905437,
+      "ece": 0.028660555914431427,
+      "mce": 0.14039552370707198,
+      "mean_confidence": 0.9018589246050491,
+      "top3_accuracy": 0.9840909090909091,
+      "top5_accuracy": 0.9925324675324675,
+      "escalation_at_stored_threshold": {
+        "threshold": 0.6653143763542175,
+        "target_accuracy": 0.97,
+        "coverage": 0.8944805194805194,
+        "selective_accuracy": 0.9698729582577132,
+        "target_met_on_test": false
+      },
+      "batch_predict_seconds_all_test": 4.637595110999882,
+      "predictions_sha256": "7668dfc32f7f86134c5ada20c7c82141eb2ab6110ab1304c46d557e84c706194",
+      "accuracy_ci95": [
+        0.9217532467532468,
+        0.938961038961039
+      ],
+      "macro_f1_ci95": [
+        0.9207415092614596,
+        0.9382866836607102
+      ]
+    }
+  },
+  "champion_vs_others": [
+    {
+      "champion": "minilm",
+      "other": "tfidf_word",
+      "accuracy_delta": 0.04058441558441561,
+      "accuracy_delta_ci95": [
+        0.030519480519480502,
+        0.05064935064935072
+      ],
+      "macro_f1_delta": 0.04009714122826935,
+      "macro_f1_delta_ci95": [
+        0.030541499904396023,
+        0.05090469326628895
+      ],
+      "mcnemar": {
+        "only_a_correct": 199,
+        "only_b_correct": 74,
+        "both_wrong": 140,
+        "p_value": 2.1367605599169412e-14
+      }
+    },
+    {
+      "champion": "minilm",
+      "other": "tfidf_word_char",
+      "accuracy_delta": 0.01753246753246751,
+      "accuracy_delta_ci95": [
+        0.008441558441558472,
+        0.026948051948051943
+      ],
+      "macro_f1_delta": 0.017117440808762874,
+      "macro_f1_delta_ci95": [
+        0.008113792330906764,
+        0.026702173808859433
+      ],
+      "mcnemar": {
+        "only_a_correct": 130,
+        "only_b_correct": 76,
+        "both_wrong": 138,
+        "p_value": 0.00020560691138247206
+      }
+    }
+  ],
+  "v1_recorded_results": [
+    {
+      "model": "word_char_tfidf",
+      "accuracy": 0.8996753246753246,
+      "macro_f1": 0.8996393853103619,
+      "test_examples": 3080
+    },
+    {
+      "model": "minilm_embeddings_logreg_C10",
+      "accuracy": 0.9295454545454546,
+      "macro_f1": 0.9294277062366627,
+      "test_examples": 3080
+    }
+  ],
+  "environment": {
+    "timestamp_utc": "2026-12-08T02:38:19+00:00",
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1362-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "git_commit": "c68a31e19b3f9e3e0f85eef91c4bfbac45678d7a",
+    "packages": {
+      "banking77-intent": "2.0.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0",
+      "sentence-transformers": "6.2.0",
+      "transformers": "5.26.0",
+      "tokenizers": "0.23.3",
+      "huggingface-hub": "2.6.0",
+      "torch": "2.15.0"
+    },
+    "torch_threads": 4,
+    "cuda_available": false
+  }
+}

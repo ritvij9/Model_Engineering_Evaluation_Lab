@@ -1,0 +1,83 @@
+# BANKING77 V2 experiment configuration.
+#
+# Every path is resolved relative to `paths.root`, which is itself relative to
+# this file, so commands work from any working directory.
+#
+# Fairness invariant: all model families share ONE regularization grid
+# ([tuning].C_grid), ONE set of CV folds ([cv]) and ONE selection metric.
+# Families may not override the grid (enforced in config.py and the tests).
+
+seed = 42
+
+[paths]
+root = ".."
+reports_dir = "reports/v2"
+models_dir = "models/v2"
+cache_dir = ".cache/banking77"
+v1_test_summary = "reports/official_test_summary.json"
+
+[data]
+train_path = "data/raw/train.csv"
+test_path = "data/raw/test.csv"
+text_column = "text"
+label_column = "category"
+# The PolyAI repository is the original source. Integrity is enforced by the
+# SHA-256 pins below rather than by the URL.
+train_url = "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/train.csv"
+test_url = "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/test.csv"
+train_sha256 = "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b"
+test_sha256 = "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+train_rows = 10003
+test_rows = 3080
+
+[cv]
+n_splits = 5
+seed = 42
+selection_metric = "macro_f1"
+n_jobs = 4
+
+[tuning]
+C_grid = [0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0]
+max_iter = 5000
+
+[families.tfidf_word]
+kind = "tfidf"
+word_ngram_range = [1, 2]
+word_min_df = 2
+
+[families.tfidf_word_char]
+kind = "tfidf"
+word_ngram_range = [1, 2]
+word_min_df = 2
+char_analyzer = "char_wb"
+char_ngram_range = [3, 5]
+char_min_df = 2
+char_max_features = 200000
+
+[families.minilm]
+kind = "embedding"
+model_id = "sentence-transformers/all-MiniLM-L6-v2"
+# Pinned Hugging Face commit; the model's own pipeline ends in a Normalize layer.
+revision = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+batch_size = 32
+
+[inference]
+top_k = 3
+# Business assumption, not a measured property: messages are routed
+# automatically only when the threshold chosen on out-of-fold training
+# predictions gives at least this accuracy on the auto-routed share.
+escalation_target_accuracy = 0.97
+
+[evaluation]
+bootstrap_samples = 2000
+bootstrap_seed = 0
+calibration_bins = 15
+coverage_thresholds = [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95]
+error_examples_per_pair = 5
+
+[benchmark]
+single_message_runs = 300
+warmup_runs = 20
+batch_sizes = [32, 256]
+batch_repeats = 5
+seed = 0

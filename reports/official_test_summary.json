@@ -1,0 +1,34 @@
+{
+  "dataset": "BANKING77",
+  "train_examples": 10003,
+  "test_examples": 3080,
+  "test_used_for_model_selection": false,
+  "selected_minilm_C": 10.0,
+  "metrics": [
+    {
+      "model": "word_char_tfidf",
+      "accuracy": 0.8996753246753246,
+      "macro_f1": 0.8996393853103619,
+      "test_examples": 3080
+    },
+    {
+      "model": "minilm_embeddings_logreg_C10",
+      "accuracy": 0.9295454545454546,
+      "macro_f1": 0.9294277062366627,
+      "test_examples": 3080
+    }
+  ],
+  "timings": {
+    "char_tfidf_fit_seconds": 9.130368000012822,
+    "char_tfidf_test_prediction_seconds": 0.18938369990792125,
+    "minilm_embedding_generation_seconds": 31.35433949995786,
+    "minilm_classifier_fit_seconds": 4.600556900026277,
+    "minilm_test_prediction_seconds": 0.002361399936489761
+  },
+  "versions": {
+    "sentence-transformers": "6.2.0",
+    "scikit-learn": "1.9.1",
+    "datasets": "5.1.0",
+    "pandas": "3.1.0"
+  }
+}

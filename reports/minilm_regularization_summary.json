@@ -1,0 +1,33 @@
+{
+  "experiment": "minilm_logistic_regression_regularization",
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 42,
+  "selected_C": 10.0,
+  "selection_metric": "validation_macro_f1",
+  "results": [
+    {
+      "C": 0.01,
+      "accuracy": 0.43228385807096453,
+      "macro_f1": 0.3274895374702347,
+      "classifier_fit_seconds": 0.1871963000157848
+    },
+    {
+      "C": 0.1,
+      "accuracy": 0.815592203898051,
+      "macro_f1": 0.7715371187568385,
+      "classifier_fit_seconds": 0.39442129991948605
+    },
+    {
+      "C": 1.0,
+      "accuracy": 0.9045477261369316,
+      "macro_f1": 0.9073320832749759,
+      "classifier_fit_seconds": 0.9088139000814408
+    },
+    {
+      "C": 10.0,
+      "accuracy": 0.9205397301349325,
+      "macro_f1": 0.9223665511024036,
+      "classifier_fit_seconds": 1.9922772001009434
+    }
+  ]
+}

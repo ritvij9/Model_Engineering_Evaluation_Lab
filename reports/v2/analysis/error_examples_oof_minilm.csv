@@ -1,0 +1,76 @@
+true_label,predicted_label,confidence,text
+wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.9840126037597656,I believe my exchange rate is incorrect
+wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.9211534261703491,"When I received my money, it was not in the correct amount. The exchange rate was not what it should have been."
+wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.9125743508338928,Whats wrong with my currency exchange?
+wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.8977980017662048,I think I was charged a different exchange rate than what was posted at the time.
+wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.8855786919593811,Why is the exchange rate different than expected on my transaction?
+declined_transfer,failed_transfer,0.9474077820777893,"i have tried everything to complete a transfer but can't, what should i do next"
+declined_transfer,failed_transfer,0.8166659474372864,I have a problem with a transfer. It didn't work. Can you tell me why?
+declined_transfer,failed_transfer,0.7532972097396851,"Why are all my transfers failing?  I have the details right and they won't complete.  I've been trying all day and they still won't go through, this is URGENT, please help."
+declined_transfer,failed_transfer,0.7474735379219055,I wanted to know why my transaction didn't go through.
+declined_transfer,failed_transfer,0.732344388961792,My transfer was rejected
+top_up_reverted,top_up_failed,0.9125214219093323,The app declined my top up. What did I do wrong?
+top_up_reverted,top_up_failed,0.8651927709579468,My top up was rejected. Why?
+top_up_reverted,top_up_failed,0.8545242547988892,I topped up but the app declined it
+top_up_reverted,top_up_failed,0.8059297800064087,I am unable to use my top-up on the app. Could you explain this to me?
+top_up_reverted,top_up_failed,0.7564483284950256,Why was my top-up declined?
+card_arrival,card_delivery_estimate,0.968364417552948,maximum how many days get the courier?
+card_arrival,card_delivery_estimate,0.9629335403442383,How long will it take for me to get my card?
+card_arrival,card_delivery_estimate,0.612775444984436,What is the expected delivery date for my card?
+card_arrival,card_delivery_estimate,0.5994502305984497,Could you send me and up date on the arrival of my card?
+card_arrival,card_delivery_estimate,0.5839288830757141,Is there a way I can get my card expedited?
+card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,0.7683375477790833,My rate of exchange was wrong.
+card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,0.676261842250824,I did not receive the correct amount for the exchange rate.
+card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,0.6415115594863892,Why is the exchange rate different from what I expected?
+card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,0.611272394657135,I think the currency exchange that's been applied is wrong.
+card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,0.6099531650543213,Why was my exchange rate a different amount than usual?
+card_delivery_estimate,card_arrival,0.9789397120475769,Can I get my card fast tracked?
+card_delivery_estimate,card_arrival,0.8647145628929138,I placed my order a week ago. Is it ok that my card isn't here yet?
+card_delivery_estimate,card_arrival,0.8380716443061829,I ordered my card a couple weeks ago and haven't received it yet. When can I expect it?
+card_delivery_estimate,card_arrival,0.8177345991134644,"I haven't received my card yet, how long does it normally take?"
+card_delivery_estimate,card_arrival,0.8130139708518982,I'm worried my card might be lost in the mail? How long does it usually take to arrive?
+failed_transfer,beneficiary_not_allowed,0.9170827269554138,I was unable to transfer money from my account.
+failed_transfer,beneficiary_not_allowed,0.8484373092651367,I couldnt transfer money from my account.
+failed_transfer,beneficiary_not_allowed,0.7502490282058716,The app says my transfer failed
+failed_transfer,beneficiary_not_allowed,0.6635070443153381,Why wont the other bank take my money?? Is it not good enough?? There's sufficient funds but I keep getting denied a standard transfer. Ive tried 5 times!
+failed_transfer,beneficiary_not_allowed,0.66146320104599,Why can I not make a transfer?
+pending_top_up,top_up_failed,0.9490007758140564,"I tried to top up, but it didn't finish."
+pending_top_up,top_up_failed,0.9486739635467529,The top-up is broken.
+pending_top_up,top_up_failed,0.6651302576065063,I added money to the card but the transaction didn't go through
+pending_top_up,top_up_failed,0.6295639276504517,Is my top up not working?
+pending_top_up,top_up_failed,0.5738128423690796,What if my top up doesn't go through?
+transfer_timing,balance_not_updated_after_bank_transfer,0.7866531610488892,How long until the transfer is reflected on my account balance?
+transfer_timing,balance_not_updated_after_bank_transfer,0.722999632358551,Will the transfer show up in my account soon?
+transfer_timing,balance_not_updated_after_bank_transfer,0.7119380235671997,Why hasn't the transfer shown up in my account yet?
+transfer_timing,balance_not_updated_after_bank_transfer,0.7072219848632812,How do i transfer something faster than normal?
+transfer_timing,balance_not_updated_after_bank_transfer,0.6720152497291565,"I just did a transfer, but don't see the money in my account. What's up?"
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.9978869557380676,There is a payment I don't recognise!
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.9023270606994629,My accounts been charged a payment for something I didn't make.
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.747295618057251,There was a charge made on my card from a couple weeks ago and I don't remember making the purchase. Nor do I remember the company itself. Can we trace this at all to confirm if I did it or not?
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.7008241415023804,I have an unauthorized charge.
+direct_debit_payment_not_recognised,card_payment_not_recognised,0.6373575925827026,Purchases I did not make are appearing in my bank statement?
+balance_not_updated_after_bank_transfer,pending_transfer,0.9734828472137451,My transfer is pending too long.
+balance_not_updated_after_bank_transfer,pending_transfer,0.9624598026275635,How long does it take for a transfer to post
+balance_not_updated_after_bank_transfer,pending_transfer,0.8252248764038086,I am still waiting for a transfer I did
+balance_not_updated_after_bank_transfer,pending_transfer,0.7514376640319824,Why am I still waiting for a transfer?
+balance_not_updated_after_bank_transfer,pending_transfer,0.4211702048778534,I am wondering about a transfer from a different country that doesn't show up yet?
+beneficiary_not_allowed,failed_transfer,0.7823402285575867,My transfer to an account failed.
+beneficiary_not_allowed,failed_transfer,0.7428617477416992,Why can I not do a  transfer
+beneficiary_not_allowed,failed_transfer,0.663597047328949,is there something blocking me from making transfers
+beneficiary_not_allowed,failed_transfer,0.6577751040458679,Why  am I being told this  transfer will not  go thru
+beneficiary_not_allowed,failed_transfer,0.5624265670776367,"I have tried to submit a transfer a couple of times now, and for some reason, it continues to be unsuccessful. Do you know why this may be?"
+card_payment_not_recognised,direct_debit_payment_not_recognised,0.7480146884918213,how do i dispute a payment I didnt make
+card_payment_not_recognised,direct_debit_payment_not_recognised,0.6290122866630554,I need to cancel my card.  There are a few charges from a couple days ago that I didn't make.  Can I get credit for these charges?
+card_payment_not_recognised,direct_debit_payment_not_recognised,0.44046124815940857,The App shows a fraudulent payment made on my account.
+card_payment_not_recognised,direct_debit_payment_not_recognised,0.43164128065109253,I have a charge I did not make.
+card_payment_not_recognised,direct_debit_payment_not_recognised,0.3712543845176697,There are some charges that I don't recognize.  It happened days ago.  Can I get these charges back?  Should I cancel my card?
+extra_charge_on_statement,card_payment_fee_charged,0.9430155754089355,Why is there an extra fee charged?
+extra_charge_on_statement,card_payment_fee_charged,0.7673234343528748,I was charged extra or a hidden fee when I purchased something from you. What's the deal? I didn't authorize that charge.
+extra_charge_on_statement,card_payment_fee_charged,0.7428966760635376,"Hey, I got charged extra for some reason when I purchased an app. Is this a hidden fee or something? I don't think it's very cool."
+extra_charge_on_statement,card_payment_fee_charged,0.6334397792816162,Why did you charge me extra?
+extra_charge_on_statement,card_payment_fee_charged,0.591552734375,Why does my transaction have an added fee?
+failed_transfer,declined_transfer,0.8650006651878357,Why was my transaction declined?
+failed_transfer,declined_transfer,0.7035613059997559,Been trying to transfer money this morning but keep getting rejected. I don't understand why this is happening.
+failed_transfer,declined_transfer,0.5726050734519958,Hi I'm sending some money over to an investment bank I do business and the transaction is being rejected. I'm not sure why as I think I have the right details.
+failed_transfer,declined_transfer,0.49318990111351013,"What stopped my transfer, from being accepted?"
+failed_transfer,declined_transfer,0.3694513440132141,How is this transfer supposed to work? It's not working for me.

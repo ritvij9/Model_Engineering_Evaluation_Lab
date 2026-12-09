@@ -1,0 +1,55 @@
+{
+  "purpose": "Corrects V1 MiniLM error analysis, which used C=1 instead of the selected C=10",
+  "split": "V1 holdout: train_test_split(test_size=0.2, random_state=42, stratify=labels)",
+  "C": 10.0,
+  "accuracy": 0.9205397301349325,
+  "macro_f1": 0.9223665511024036,
+  "weighted_f1": 0.9206249296679252,
+  "macro_precision": 0.9272429382032674,
+  "macro_recall": 0.9210063570825574,
+  "n": 2001,
+  "errors": 159,
+  "v1_recorded_validation_macro_f1_C10": 0.9223665511024036,
+  "top_undirected_confusions": [
+    {
+      "intent_pair": "card_payment_not_recognised <-> direct_debit_payment_not_recognised",
+      "count": 6
+    },
+    {
+      "intent_pair": "card_arrival <-> card_delivery_estimate",
+      "count": 5
+    },
+    {
+      "intent_pair": "declined_transfer <-> failed_transfer",
+      "count": 4
+    },
+    {
+      "intent_pair": "balance_not_updated_after_bank_transfer <-> pending_transfer",
+      "count": 4
+    },
+    {
+      "intent_pair": "pending_top_up <-> top_up_failed",
+      "count": 4
+    },
+    {
+      "intent_pair": "card_payment_wrong_exchange_rate <-> wrong_exchange_rate_for_cash_withdrawal",
+      "count": 4
+    },
+    {
+      "intent_pair": "top_up_failed <-> top_up_reverted",
+      "count": 4
+    },
+    {
+      "intent_pair": "declined_card_payment <-> top_up_failed",
+      "count": 4
+    },
+    {
+      "intent_pair": "transfer_not_received_by_recipient <-> transfer_timing",
+      "count": 3
+    },
+    {
+      "intent_pair": "pending_transfer <-> transfer_not_received_by_recipient",
+      "count": 3
+    }
+  ]
+}

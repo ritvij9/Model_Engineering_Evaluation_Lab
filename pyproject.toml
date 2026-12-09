@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "banking77-intent"
+version = "2.0.0"
+description = "Reproducible BANKING77 intent classification: fair TF-IDF vs. MiniLM comparison, calibrated inference with confidence-based escalation."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+# Exact pins: this is an application/research project, so results must be
+# reproducible. The fully resolved environment is in requirements-lock.txt.
+dependencies = [
+    "numpy==2.5.4",
+    "pandas==3.1.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "joblib==1.6.0",
+    "sentence-transformers==6.2.0",
+    "transformers==5.26.0",
+    "tokenizers==0.23.3",
+    "huggingface-hub==2.6.0",
+    "torch==2.15.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "pytest-cov==7.1.0",
+    "ruff==0.17.6",
+]
+
+[project.scripts]
+banking77 = "banking77.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+banking77 = ["resources/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "slow: needs the real MiniLM model (network or a warm Hugging Face cache)",
+    "data: needs the real BANKING77 CSV files in data/raw/",
+]
+filterwarnings = ["error::sklearn.exceptions.ConvergenceWarning"]
+
+[tool.coverage.run]
+source = ["banking77"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+# scripts/ holds the frozen V1 experiment scripts, kept byte-for-byte for provenance.
+extend-exclude = ["scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "NPY", "PL", "RUF"]
+ignore = [
+    "PLR0913",  # many-argument functions are acceptable for experiment entry points
+    "PLR2004",  # magic values are fine in tests and metric code
+    "PLC0415",  # lazy imports keep heavy dependencies (torch) off the import path
+    "PLR0917",  # keyword-heavy experiment helpers; positional count is not a useful signal here
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["PLR0915"]
+# Linear report rendering and CLI dispatch: long by nature, not by tangled logic.
+"src/banking77/report.py" = ["PLR0912", "PLR0915"]
+"src/banking77/cli.py" = ["PLR0912", "PLR0915"]
